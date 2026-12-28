@@ -1,5 +1,7 @@
 # AKTAN Skills
 
+[LUNA — ночная прачечная](demos/luna/README.md) · Пятисекундный пролёт камеры, редактируемая сцена Blender и скрипты сборки.
+
 [English](README.md) · [Примеры до и после](examples.md) · [Как помочь](CONTRIBUTING.md) · [Лицензия MIT для этой папки](LICENSE)
 
 ### Быстрая установка

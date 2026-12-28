@@ -4,6 +4,8 @@
 
 [Русский](README.ru.md) · [Before and after](examples.md) · [Contribute a test](CONTRIBUTING.md)
 
+[LUNA · Blender short film](demos/luna/README.md) · Explore the editable 3D scene, five-second camera move and procedural sound.
+
 A set of 14 Codex skills for creators who need a shot list, a tighter opening or a publishing check. Start with one brief. [AKTAN Director](skills/aktan-director/SKILL.md) selects the relevant instructions for that task.
 
 > $aktan-director Turn “Today we’re making pasta” into an eight-second opening. I have a fork close-up, a plate with pooled sauce and a shot of the chef adding pasta water. Give me the edit in English. No upload.
