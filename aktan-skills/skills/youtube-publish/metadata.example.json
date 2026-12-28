@@ -1,0 +1,14 @@
+{
+  "title": "Как я смонтировал ролик за 10 минут",
+  "description": "Короткое описание ролика.\n\nТаймкоды:\n00:00 Вступление\n01:30 Основная часть\n\n#монтаж #видео",
+  "tags": ["монтаж", "видеомонтаж", "туториал"],
+  "category_id": "22",
+  "privacy": "public",
+  "publish_at": null,
+  "made_for_kids": false,
+  "synthetic_media": false,
+  "language": "ru",
+  "thumbnail": "обложка.jpg",
+  "playlist_id": null,
+  "notify_subscribers": true
+}
