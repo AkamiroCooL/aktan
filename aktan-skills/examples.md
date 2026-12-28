@@ -1,5 +1,13 @@
 # Before and after
 
+## Blender scene from a brief
+
+**Before** · “Make a moody laundromat.”
+
+**Prompt** · “$aktan-director Build an editable night laundromat in Blender. Frame a vertical aisle with steel washers on the right. Contrast cool window light with a warm vending machine. Move the camera forward one metre in five seconds. Check the start, midpoint and end before rendering.”
+
+**Expected result** · A separate .blend file and preview frames when Blender is available. Check reflections on tile and glass, clearance along the aisle and consistent scale. The [realism skill](skills/aktan-cinematic-realism/SKILL.md) can use a connected Blender MCP or local Blender Python. The installer does not install either dependency.
+
 These are worked editorial examples. The time ranges are proposed cuts. No audience data was collected.
 
 ## 1. A cooking Short
