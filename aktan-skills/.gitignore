@@ -1,0 +1,12 @@
+**/config/
+**/.env*
+**/token.json
+**/client_secret*.json
+*.published.json
+*.log
+__pycache__/
+*.mp4
+*.mov
+!media/install.mp4
+!media/edit.mp4
+/sandbox/
