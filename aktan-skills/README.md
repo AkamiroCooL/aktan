@@ -1,5 +1,7 @@
 # AKTAN Skills
 
+[LUNA / Nocturne](demos/luna-cinematic/README.md) · Compare two lighting passes and explore an editable Blender MCP scene.
+
 [MIT license](LICENSE) · Applies to this directory only.
 
 [Русский](README.ru.md) · [Before and after](examples.md) · [Contribute a test](CONTRIBUTING.md)
