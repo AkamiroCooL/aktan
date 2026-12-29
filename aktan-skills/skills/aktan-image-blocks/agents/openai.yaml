@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Серия изображений"
+  short_description: "Зафиксируй макет и меняй один элемент за раз"
+  default_prompt: "Используй $aktan-image-blocks для моей задачи. Зафиксируй макет и меняй один элемент за раз."

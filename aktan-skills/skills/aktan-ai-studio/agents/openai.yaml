@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Локальная AI-студия"
+  short_description: "Проверь Open Generative AI и выполни локальный рендер"
+  default_prompt: "Используй $aktan-ai-studio для моей задачи. Проверь Open Generative AI и выполни локальный рендер."

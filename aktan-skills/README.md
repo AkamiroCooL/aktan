@@ -1,10 +1,34 @@
-# AKTAN Director 2.0
+# AKTAN Director 3.0
 
-21 AKTAN skills. Director selects a small set per request. Seven new routes are listed below. [Superpowers](https://github.com/obra/superpowers) is optional and separate. See the [tested revision and 15 skill names](superpowers.lock.json). No Loore account required.
+34 AKTAN skills. Director selects a small set per request. Includes the 2.0 workflows. [Superpowers](https://github.com/obra/superpowers) is optional and separate. See the [tested revision and 15 skill names](superpowers.lock.json). No Loore account required.
 
 > $aktan-director Compare saves in Reels.csv over equal windows. Draft two chef shorts with distinct openings and verify the numbers. No upload.
 
 [CSV template](skills/aktan-analytics/template.csv) · Use one account and format per file. Run `python skills/aktan-analytics/scripts/reels.py Reels.csv`. Keep promotion labels consistent. Explicitly requested memory stays in ~/.codex/aktan-memory. Back up the old aktan-director folder outside skills before upgrading. The legacy installer demo shows 14 skills.
+
+## Cinematic Studio
+
+13 new skills. [Local Open Generative AI setup](STUDIO.md). The app, engine and weights are separate downloads.
+
+> $aktan-director Plan a 12-second short with an original kitchen robot. Give three shots with lens, light and motion at 24 fps. Local only.
+
+| Task | Skill |
+|---|---|
+| [Idea variations](skills/aktan-viral-ideas/SKILL.md) | aktan-viral-ideas |
+| [Frame direction](skills/aktan-image-director/SKILL.md) | aktan-image-director |
+| [Image variations](skills/aktan-image-blocks/SKILL.md) | aktan-image-blocks |
+| [Timed shots](skills/aktan-shot-list/SKILL.md) | aktan-shot-list |
+| [Visual continuity](skills/aktan-style-lock/SKILL.md) | aktan-style-lock |
+| [Camera library](skills/aktan-camera/SKILL.md) | aktan-camera |
+| [Blender previs](skills/aktan-3d-previs/SKILL.md) | aktan-3d-previs |
+| [Motion graphics](skills/aktan-motion-design/SKILL.md) | aktan-motion-design |
+| [Color finishing](skills/aktan-cinematic-grade/SKILL.md) | aktan-cinematic-grade |
+| [Community strategy](skills/aktan-community/SKILL.md) | aktan-community |
+| [Open Generative AI](skills/aktan-ai-studio/SKILL.md) | aktan-ai-studio |
+| [Character acting](skills/aktan-character-animation/SKILL.md) | aktan-character-animation |
+| [Animated explainers](skills/aktan-3d-explainer/SKILL.md) | aktan-3d-explainer |
+
+## Director 2.x
 
 | Skill | Purpose |
 |---|---|
@@ -27,7 +51,7 @@ python "$HOME/.codex/skills/.system/skill-installer/scripts/install-skill-from-g
 
 [Русский](README.ru.md) · [Before and after](examples.md) · [Contribute a test](CONTRIBUTING.md)
 
-A set of 21 Codex skills for creators who need a shot list, a tighter opening or a publishing check. Start with one brief. [AKTAN Director](skills/aktan-director/SKILL.md) selects the relevant instructions for that task.
+A set of 34 Codex skills for creators who need a shot list, a tighter opening or a publishing check. Start with one brief. [AKTAN Director](skills/aktan-director/SKILL.md) selects the relevant instructions for that task.
 
 > $aktan-director Turn “Today we’re making pasta” into an eight-second opening. I have a fork close-up, a plate with pooled sauce and a shot of the chef adding pasta water. Give me the edit in English. No upload.
 
@@ -42,7 +66,7 @@ A set of 21 Codex skills for creators who need a shot list, a tighter opening or
 Use Python 3.9+ and Git. The installer uses only the standard library. On platforms where Python is called `python3`, substitute that command below.
 
 ```sh
-git clone --single-branch --branch codex/aktan-director-2.0 https://github.com/AkamiroCooL/aktan.git
+git clone --single-branch --branch codex/aktan-director-3.0 https://github.com/AkamiroCooL/aktan.git
 cd aktan/aktan-skills
 python install.py --dry-run
 python install.py
@@ -70,7 +94,7 @@ The installer checks SHA-256 hashes against the included manifest, ignores line-
 | Finish a food video | [Picture](skills/food-picture/SKILL.md), [Sound](skills/food-sound/SKILL.md), [Transitions](skills/food-transitions/SKILL.md) |
 | Check an export | [YouTube Publish](skills/youtube-publish/SKILL.md) |
 
-The skill instructions are in Russian. Ask for the output language in your prompt. Routing is model-driven and can vary. The package combines seven skills reconstructed from ChatGPT conversations, six adapted from Claude plus Director and seven workflow skills. This snapshot does not sync with either service.
+The skill instructions are in Russian. Ask for the output language in your prompt. Routing is model-driven and can vary. The package combines seven skills reconstructed from ChatGPT conversations, six adapted from Claude plus Director and twenty additional skills. This snapshot does not sync with either service.
 
 ## Local checks
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Объяснение в 3D"
+  short_description: "Собери короткую 3D-историю с наглядной проверкой"
+  default_prompt: "Используй $aktan-3d-explainer для моей задачи. Собери короткую 3D-историю с наглядной проверкой."

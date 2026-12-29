@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Моушн-дизайн"
+  short_description: "Подготовь анимацию графики и проверь читаемость"
+  default_prompt: "Используй $aktan-motion-design для моей задачи. Подготовь анимацию графики и проверь читаемость."

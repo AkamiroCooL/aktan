@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Черновая 3D-сцена"
+  short_description: "Проверь масштаб, постановку и камеру в Blender"
+  default_prompt: "Используй $aktan-3d-previs для моей задачи. Проверь масштаб, постановку и камеру в Blender."

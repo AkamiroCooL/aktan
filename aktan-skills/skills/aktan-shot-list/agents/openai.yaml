@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Раскадровка"
+  short_description: "Составь покадровый план с точным таймингом"
+  default_prompt: "Используй $aktan-shot-list для моей задачи. Составь покадровый план с точным таймингом."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Анимация персонажей"
+  short_description: "Спланируй позы, взгляды, контакты и синхронизацию речи"
+  default_prompt: "Используй $aktan-character-animation для моей задачи. Спланируй позы, взгляды, контакты и синхронизацию речи."

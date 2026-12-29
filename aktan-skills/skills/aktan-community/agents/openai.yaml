@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Сообщество"
+  short_description: "Спланируй путь участника от ролика до возврата"
+  default_prompt: "Используй $aktan-community для моей задачи. Спланируй путь участника от ролика до возврата."

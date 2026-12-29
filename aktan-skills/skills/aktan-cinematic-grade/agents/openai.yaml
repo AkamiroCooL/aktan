@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Цветокоррекция"
+  short_description: "Согласуй экспозицию, баланс и цвет соседних планов"
+  default_prompt: "Используй $aktan-cinematic-grade для моей задачи. Согласуй экспозицию, баланс и цвет соседних планов."

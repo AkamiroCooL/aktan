@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Единство стиля"
+  short_description: "Проверь совпадение стиля между соседними кадрами"
+  default_prompt: "Используй $aktan-style-lock для моей задачи. Проверь совпадение стиля между соседними кадрами."

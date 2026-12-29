@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Варианты идеи"
+  short_description: "Предложи три самостоятельные версии удачной идеи"
+  default_prompt: "Используй $aktan-viral-ideas для моей задачи. Предложи три самостоятельные версии удачной идеи."

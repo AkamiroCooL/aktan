@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Постановка кадра"
+  short_description: "Собери кадр из оптики, света и действия героя"
+  default_prompt: "Используй $aktan-image-director для моей задачи. Собери кадр из оптики, света и действия героя."

@@ -1,12 +1,36 @@
-# AKTAN Director 2.0
+# AKTAN Director 3.0
 
-21 навык AKTAN. Director подбирает инструкции по задаче. Семь новых направлений приведены ниже. [Superpowers](https://github.com/obra/superpowers) подключается отдельно и не требует Loore. [Версия и 15 имён](superpowers.lock.json).
+34 навыка AKTAN. Director подбирает инструкции по задаче. Включает навыки версии 2.0. [Superpowers](https://github.com/obra/superpowers) подключается отдельно и не требует Loore. [Версия и 15 имён](superpowers.lock.json).
 
 > $aktan-director Сравни сохранения в Reels.csv за одинаковый срок. Предложи две идеи для шефа, дай первые кадры и проверь расчёты. Без публикации.
 
 [Шаблон CSV](skills/aktan-analytics/template.csv) · Один аккаунт и формат на файл. Запуск из этой папки — `python skills/aktan-analytics/scripts/reels.py Reels.csv`. Статус продвижения пиши одинаково. Память хранится локально в ~/.codex/aktan-memory по запросу.
 
 Для обновления старой версии сначала сохрани папку aktan-director за пределами skills и сравни изменения. Установщик не заменяет изменённые файлы. Старое видео установки показывает 14 навыков.
+
+## Cinematic Studio
+
+13 новых навыков. [Локальное подключение Open Generative AI](STUDIO.md). Приложение, модель и движок устанавливаются отдельно.
+
+> $aktan-director Подготовь 12-секундный ролик с оригинальным роботом на кухне. Дай три плана с оптикой, светом и движением. 24 fps, без облака.
+
+| Задача | Навык |
+|---|---|
+| [Варианты идеи](skills/aktan-viral-ideas/SKILL.md) | aktan-viral-ideas |
+| [Постановка кадра](skills/aktan-image-director/SKILL.md) | aktan-image-director |
+| [Серия изображений](skills/aktan-image-blocks/SKILL.md) | aktan-image-blocks |
+| [Раскадровка](skills/aktan-shot-list/SKILL.md) | aktan-shot-list |
+| [Единство стиля](skills/aktan-style-lock/SKILL.md) | aktan-style-lock |
+| [Камера и оптика](skills/aktan-camera/SKILL.md) | aktan-camera |
+| [Черновая 3D-сцена](skills/aktan-3d-previs/SKILL.md) | aktan-3d-previs |
+| [Моушн-дизайн](skills/aktan-motion-design/SKILL.md) | aktan-motion-design |
+| [Цветокоррекция](skills/aktan-cinematic-grade/SKILL.md) | aktan-cinematic-grade |
+| [Сообщество](skills/aktan-community/SKILL.md) | aktan-community |
+| [Локальная AI-студия](skills/aktan-ai-studio/SKILL.md) | aktan-ai-studio |
+| [Анимация персонажей](skills/aktan-character-animation/SKILL.md) | aktan-character-animation |
+| [Объяснение в 3D](skills/aktan-3d-explainer/SKILL.md) | aktan-3d-explainer |
+
+## Director 2.x
 
 | Skill | Назначение |
 |---|---|
@@ -41,7 +65,7 @@ python install.py --check
 
 [Демо установки](media/install.mp4) · [Монтаж первых восьми секунд](media/edit.mp4)
 
-21 навык Codex для разработки и монтажа видео. Начни с [aktan-director](skills/aktan-director/SKILL.md). Он выбирает нужные инструкции по задаче и материалам.
+34 навыка Codex для разработки и монтажа видео. Начни с [aktan-director](skills/aktan-director/SKILL.md). Он выбирает нужные инструкции по задаче и материалам.
 
 > $aktan-director Подготовь из одной съёмки шефа англоязычный Short на 20 секунд и Reels про закулисье. Дай два разных начала и список общих кадров.
 
@@ -70,4 +94,4 @@ python skills/youtube-publish/scripts/publish.py --video video.mp4 --dry-run
 
 Этот режим проверяет файл без загрузки. Для API см. [настройку](skills/youtube-publish/SETUP.md). Храни OAuth-файлы и ключи вне Git. Telegram по умолчанию отключён.
 
-Состав версии — семь адаптаций по материалам ChatGPT, шесть перенесённых навыков Claude плюс Director и семь новых навыков. Синхронизация с облачными версиями не выполняется.
+Состав версии — семь адаптаций по материалам ChatGPT, шесть перенесённых навыков Claude плюс Director и двадцать дополнительных навыков. Синхронизация с облачными версиями не выполняется.
