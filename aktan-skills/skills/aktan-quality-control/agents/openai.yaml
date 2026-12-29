@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Контроль качества"
+  short_description: "Проверь готовый материал по исходному заданию"
+  default_prompt: "Используй $aktan-quality-control для моей задачи. Проверь готовый материал по исходному заданию."

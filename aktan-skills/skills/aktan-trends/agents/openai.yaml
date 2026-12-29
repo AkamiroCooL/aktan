@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Тренды"
+  short_description: "Проверь рост темы и предложи оригинальный тест"
+  default_prompt: "Используй $aktan-trends для моей задачи. Проверь рост темы и предложи оригинальный тест."

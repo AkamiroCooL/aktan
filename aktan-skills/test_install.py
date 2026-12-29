@@ -21,7 +21,7 @@ class Installation(unittest.TestCase):
 
     def test_repeat_preserves_local_state(self):
         install.install(self.dest)
-        self.assertEqual(len(list(self.dest.glob("*/SKILL.md"))), 14)
+        self.assertEqual(len(list(self.dest.glob("*/SKILL.md"))), 21)
         note = self.dest / "aktan-story" / "notes.txt"
         note.write_text("keep")
         install.install(self.dest)

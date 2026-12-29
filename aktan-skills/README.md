@@ -1,10 +1,33 @@
-# AKTAN Skills
+# AKTAN Director 2.0
+
+21 AKTAN skills. Director selects a small set per request. Seven new routes are listed below. [Superpowers](https://github.com/obra/superpowers) is optional and separate. See the [tested revision and 15 skill names](superpowers.lock.json). No Loore account required.
+
+> $aktan-director Compare saves in Reels.csv over equal windows. Draft two chef shorts with distinct openings and verify the numbers. No upload.
+
+[CSV template](skills/aktan-analytics/template.csv) · Use one account and format per file. Run `python skills/aktan-analytics/scripts/reels.py Reels.csv`. Keep promotion labels consistent. Explicitly requested memory stays in ~/.codex/aktan-memory. Back up the old aktan-director folder outside skills before upgrading. The legacy installer demo shows 14 skills.
+
+| Skill | Purpose |
+|---|---|
+| [aktan-memory](skills/aktan-memory/SKILL.md) | Project briefs |
+| [aktan-research](skills/aktan-research/SKILL.md) | Source comparison |
+| [aktan-analytics](skills/aktan-analytics/SKILL.md) | Performance metrics |
+| [aktan-trends](skills/aktan-trends/SKILL.md) | Trend validation |
+| [aktan-workflow](skills/aktan-workflow/SKILL.md) | Production planning |
+| [aktan-quality-control](skills/aktan-quality-control/SKILL.md) | Delivery checks |
+| [aktan-business](skills/aktan-business/SKILL.md) | UGC offers |
+
+To install the pinned skills with skill-installer, run this from aktan-skills in PowerShell. Skip if the plugin is installed.
+```powershell
+$lock = Get-Content superpowers.lock.json -Raw | ConvertFrom-Json
+$paths = $lock.skills | ForEach-Object { "skills/$_" }
+python "$HOME/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py" --repo $lock.repository --ref $lock.commit --path $paths
+```
 
 [MIT license](LICENSE) · Applies to this directory only.
 
 [Русский](README.ru.md) · [Before and after](examples.md) · [Contribute a test](CONTRIBUTING.md)
 
-A set of 14 Codex skills for creators who need a shot list, a tighter opening or a publishing check. Start with one brief. [AKTAN Director](skills/aktan-director/SKILL.md) selects the relevant instructions for that task.
+A set of 21 Codex skills for creators who need a shot list, a tighter opening or a publishing check. Start with one brief. [AKTAN Director](skills/aktan-director/SKILL.md) selects the relevant instructions for that task.
 
 > $aktan-director Turn “Today we’re making pasta” into an eight-second opening. I have a fork close-up, a plate with pooled sauce and a shot of the chef adding pasta water. Give me the edit in English. No upload.
 
@@ -19,7 +42,7 @@ A set of 14 Codex skills for creators who need a shot list, a tighter opening or
 Use Python 3.9+ and Git. The installer uses only the standard library. On platforms where Python is called `python3`, substitute that command below.
 
 ```sh
-git clone --single-branch --branch codex/aktan-skills https://github.com/AkamiroCooL/aktan.git
+git clone --single-branch --branch codex/aktan-director-2.0 https://github.com/AkamiroCooL/aktan.git
 cd aktan/aktan-skills
 python install.py --dry-run
 python install.py
@@ -47,7 +70,7 @@ The installer checks SHA-256 hashes against the included manifest, ignores line-
 | Finish a food video | [Picture](skills/food-picture/SKILL.md), [Sound](skills/food-sound/SKILL.md), [Transitions](skills/food-transitions/SKILL.md) |
 | Check an export | [YouTube Publish](skills/youtube-publish/SKILL.md) |
 
-The skill instructions are in Russian. Ask for the output language in your prompt. Routing is model-driven and can vary. The package combines seven skills reconstructed from ChatGPT conversations, six adapted from Claude and a new director. This snapshot does not sync with either service.
+The skill instructions are in Russian. Ask for the output language in your prompt. Routing is model-driven and can vary. The package combines seven skills reconstructed from ChatGPT conversations, six adapted from Claude plus Director and seven workflow skills. This snapshot does not sync with either service.
 
 ## Local checks
 

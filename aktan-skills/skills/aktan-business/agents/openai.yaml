@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Работа с брендами"
+  short_description: "Подготовь предложение и рассчитай условия UGC"
+  default_prompt: "Используй $aktan-business для моей задачи. Подготовь предложение и рассчитай условия UGC."

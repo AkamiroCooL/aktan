@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Память проекта"
+  short_description: "Собери бриф и сохрани подтверждённые решения"
+  default_prompt: "Используй $aktan-memory для моей задачи. Собери бриф и сохрани подтверждённые решения."

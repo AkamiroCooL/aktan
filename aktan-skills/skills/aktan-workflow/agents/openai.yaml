@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · План работы"
+  short_description: "Разбей задачу на этапы с проверяемым результатом"
+  default_prompt: "Используй $aktan-workflow для моей задачи. Разбей задачу на этапы с проверяемым результатом."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Исследование"
+  short_description: "Сравни источники и проверь выводы о конкурентах"
+  default_prompt: "Используй $aktan-research для моей задачи. Сравни источники и проверь выводы о конкурентах."

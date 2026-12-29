@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKTAN · Аналитика"
+  short_description: "Сравни метрики роликов за равные интервалы"
+  default_prompt: "Используй $aktan-analytics для моей задачи. Сравни метрики роликов за равные интервалы."
