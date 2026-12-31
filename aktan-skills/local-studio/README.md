@@ -1,0 +1,16 @@
+# AKTAN Studio · Windows x64 / RTX 4050 6 GB
+
+The stdio MCP server provides 11 tools. Director can use the local image engine, launch the desktop app and run six additional backends. The bridge does not drive the desktop UI. Model files, applications and environments are separate and subject to their own licenses. No subscription or API key is required. Installation and weight downloads need network access.
+
+## Recreate the machine layout
+
+1. Install the skills and desktop image profile described in [STUDIO.md](../STUDIO.md). Copy this directory to ~/Documents/Codex/AKTAN-Studio/tools and run setup there. The scripts expect Python 3.12 in the default per-user Windows folder, FFmpeg and ffprobe on PATH. Use Python 3.11 with mcp (1.x), psutil, requests and Pillow for the MCP host.
+2. For speech and lip sync create a Python 3.11 venv named env. Install torch 2.10.0 + cu128, torchvision 0.25.0, torchaudio 2.10.0, piper-tts 1.9.3, opencv-python-headless 4.12.0.88, librosa 0.11, accelerate 1.16, diffusers 0.36 and transformers 4.54. Place [MuseTalk](https://github.com/TMElyralab/MuseTalk/tree/69963839c0cdb66f63a6530c98a329dc3015138b) in MuseTalk. Use one visible frontal face with consent. Piper runs on CPU.
+3. For text to video install [Wan2GP](https://github.com/deepbeepmeep/Wan2GP/tree/2f8de1aa48df28b53c6e7b0a775895307c83e584) in Wan2GP with its requirements in a separate Python 3.11 venv named wanenv. The preset uses profile 5, SDPA, 416×240 at 16 fps. Run python getweights.py weights.txt for Piper and MuseTalk and python getweights.py wan.txt for Wan. Review the manifests first. Downloads are large and skip existing files.
+4. Place ComfyUI portable in ~/AI/ComfyUI_windows_portable. Run python prepare.py from tools. It writes models.yaml and, when Wan2GP is present, backs up and patches its Wan handler to request only the VAE alongside the text encoder for the 1.3B preset. ComfyUI uses localhost port 8196 with custom nodes disabled.
+5. Extract [RIFE ncnn Vulkan](https://github.com/nihui/rife-ncnn-vulkan/releases/tag/20221029) into rife with rife-v4.6 and [Real-ESRGAN ncnn Vulkan](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) into Real-ESRGAN with models/realesrgan-x4plus. The Windows build used here was 20220424. Verify the Vulkan device index before running. This laptop uses index 1 in studio_mcp.py and enhance.py.
+6. Run python check.py studio_status with the MCP host interpreter. To register in Codex run python connect.py with the absolute path of that interpreter as its only argument. It backs up an existing config.toml before adding a missing server. Restart Codex and run python client.py to list tools.
+
+## First run
+
+Run python client.py studio_status, then python client.py studio_image '{"prompt":"a blue bowl","seed":17}'. Use filenames under inbox or results. Available commands include comfy_resize, comfy_image, speech_ru, lip_sync, wan_video, interpolate, upscale and enhance_shot. Run one GPU job at a time. studio_open launches the installed desktop application. Verify outputs separately because status only checks file presence for the six backends. The demo uses studio_image and upscale. The environment notes describe the tested laptop, not a standalone installer.

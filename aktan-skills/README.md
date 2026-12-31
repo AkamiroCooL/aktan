@@ -113,3 +113,7 @@ Running without that flag can upload to YouTube. [API setup](skills/youtube-publ
 ## Try a first contribution
 
 [Report a reproducible issue](https://github.com/AkamiroCooL/aktan/issues/new?title=%5BAKTAN%20Skills%5D%20Install%20report) or [test an example](CONTRIBUTING.md). A report with one command, its output and the operating system is useful even without a patch.
+
+## AKTAN Studio MCP · RTX 4050
+
+[Local MCP · 6 backends / 11 tools](local-studio/README.md) · [Lava Run · 15 s · MP4 + source](demos/skyrun/README.md)

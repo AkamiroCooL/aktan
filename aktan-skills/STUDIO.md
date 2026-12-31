@@ -30,3 +30,7 @@ python $bridge open
 ## English
 
 Windows x64 local image profile. Store the pinned desktop app in app/, Vulkan binaries in data/bin/ and DreamShaper 8 weights in data/models/ under AKTAN_STUDIO_HOME. Run the commands above. The bridge shares model files and the CLI with the desktop app. It does not provide a remote account, cloud credits or a video model.
+
+## AKTAN Studio MCP · RTX 4050
+
+[Local MCP · 6 backends / 11 tools](local-studio/README.md) · [Lava Run · 15 s · MP4 + source](demos/skyrun/README.md)

@@ -95,3 +95,7 @@ python skills/youtube-publish/scripts/publish.py --video video.mp4 --dry-run
 Этот режим проверяет файл без загрузки. Для API см. [настройку](skills/youtube-publish/SETUP.md). Храни OAuth-файлы и ключи вне Git. Telegram по умолчанию отключён.
 
 Состав версии — семь адаптаций по материалам ChatGPT, шесть перенесённых навыков Claude плюс Director и двадцать дополнительных навыков. Синхронизация с облачными версиями не выполняется.
+
+## AKTAN Studio MCP · RTX 4050
+
+[Local MCP · 6 backends / 11 tools](local-studio/README.md) · [Lava Run · 15 s · MP4 + source](demos/skyrun/README.md)

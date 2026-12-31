@@ -1,0 +1,7 @@
+DeepBeepMeep/Wan2.1 Wan2.1_VAE.safetensors Wan2GP/ckpts/Wan2.1_VAE.safetensors
+DeepBeepMeep/Wan2.1 umt5-xxl/special_tokens_map.json Wan2GP/ckpts/umt5-xxl/special_tokens_map.json
+DeepBeepMeep/Wan2.1 umt5-xxl/spiece.model Wan2GP/ckpts/umt5-xxl/spiece.model
+DeepBeepMeep/Wan2.1 umt5-xxl/tokenizer.json Wan2GP/ckpts/umt5-xxl/tokenizer.json
+DeepBeepMeep/Wan2.1 umt5-xxl/tokenizer_config.json Wan2GP/ckpts/umt5-xxl/tokenizer_config.json
+DeepBeepMeep/Wan2.1 wan2.1_text2video_1.3B_mbf16.safetensors Wan2GP/ckpts/wan2.1_text2video_1.3B_mbf16.safetensors
+DeepBeepMeep/Wan2.1 umt5-xxl/models_t5_umt5-xxl-enc-quanto_int8.safetensors Wan2GP/ckpts/umt5-xxl/models_t5_umt5-xxl-enc-quanto_int8.safetensors
