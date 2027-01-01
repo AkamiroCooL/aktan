@@ -1,0 +1,104 @@
+{
+  "meme-sounds": {
+    "repo": "TravnikovDev/claude-meme-sounds-skill",
+    "rev": "0b8f5b9442f2c6cd0d08c388e2c63da87ae885e6",
+    "folder": "skills/meme-sounds",
+    "files": {
+      "catalog.json": "9885c2670186d55e350f908f00c773c91c7d41197a33d9020c656e9a00004b11",
+      "catalog.yaml": "a4a904e39fb88f9aec87a6a112ea8c11850eec6b411c73e13a9b29e43e80aaf5",
+      "scripts/cue.py": "e1a4b817a48496fb29b840a1f2db5f6b383a006f1086b4c2dd4e40c2e57ac34a",
+      "scripts/fetch.py": "96008f1f1e03a8fd1997794fdf72ef0af47364aaa56679079dfb01507e235524",
+      "scripts/hit.py": "870064558fa9533121ae63ad394067a92faac70714969cd8bf5caba6cc5bdd01",
+      "SKILL.md": "3bbd99e1afcf1db9deb0d3ead1325c57a5232b850c9a220d631f1690934d4eef",
+      "sounds/chime.mp3": "ad964d419b0c89767ae99097158b9bef0a42e805de552a33712187cc745374e0",
+      "sounds/dogs.mp3": "f8e047ac1baabde3f8f7e96d49ac37b07d40997f79837d7fc27f0f647befc117",
+      "sounds/LICENSES.md": "5f2a369378b551d5e3796aff3b7201505cf7011ee3c54cfe9ee7f1803b0a8c7f",
+      "sounds/notice-tone.mp3": "270c1232fff75ff9fd9704b860f0fdcfce97d758de7fc9ab699a4c32e6d50e61",
+      "sounds/train.mp3": "5b5ed8a222009d3fe45579b088076191779804a4e4d05d23bcda0c51185085ed"
+    }
+  },
+  "fun-sfx": {
+    "repo": "bryllim/fun-sfx",
+    "rev": "108dc93aab8ccc12dc69660558aa48b35fc6714c",
+    "folder": "",
+    "files": {
+      "ASSET_LICENSE.md": "5848438cfc8967a51a49b2c69999e33e0e624352dc6d90250c4309d6eb168445",
+      "assets/audio/tape-rewind-sound-effect.wav": "2c431d60cd6c9f3afef956f17f20e59dda836b028d9e816f0278a0ec61005f5e",
+      "assets/originals/alarm-sound-effect.mp3": "59bb2e64d91ce6a8893dbc105c3aec19dad62c3b7f32f4d95f8c0c2ab58b5e9a",
+      "assets/originals/anime-wow-sound-effect-free-to-use.mp3": "663a3b907240bd76480c4decf8db2c34decbee4e75d99230eb6253a4b9a85efb",
+      "assets/originals/applause-crowd-cheering-sound-effect.mp3": "0e360155a51e78eb89a8ae7f98d0c0242e0ad5e180092799989692ab76f6a39e",
+      "assets/originals/awkward-cricket-sound-effect.mp3": "89ed7e5eb7f3e1fcbb19b7e42f76b2a4eea8f004d3b6f6dd837f338b6ef29a76",
+      "assets/originals/bamboo-hit-sound-effect-hd.mp3": "ae6416cd07a23607327c38f896d29288ec98f43f9c861eaf16c2df374078c510",
+      "assets/originals/bass-boost-sound-effect.mp3": "526863fa0a8de36f5b56e4114b7527dc116131c05970ea0606e83a63035a0a36",
+      "assets/originals/camera-flash-sound-effect.mp3": "48da4f4cdf72e75964bcfbf4a8bf8debd70e05967f15ca8599f54dab146d0f2a",
+      "assets/originals/camera-shutter-sound-effect.mp3": "b224237b5c850ac76c82673638a484e98a14244eb3973a0a2310a72a958bd28b",
+      "assets/originals/cartoon-falling-sound-effect.mp3": "5058c2b5771bc18adbcca264ed260f7cd2df7421e07b7290005f8aee5cbe8137",
+      "assets/originals/ding-sound-effect-free-download.mp3": "18e25340b7cd3be1f49945c25c7cc06666ef4072ac7fb4f9d04b09c972b2015f",
+      "assets/originals/faah-sound-effect.mp3": "86ffe45893b68921dc0f74cdb816b2366c36f6a2d3ba34dfc64e77c23713acbb",
+      "assets/originals/huh-sound-effect.mp3": "4a01f3743bd9b441447d1900966ce8bdb27011f34066d9383773023b944ad7b8",
+      "assets/originals/snore-mimimimimimimi-sound-effect-cartoon-sleeping-sound-effect.mp3": "b80e27ad14c7d55444e6ef57660cd65f57b691ff9e2473576f81673eded570ff",
+      "assets/originals/splat-sound-effects-no-copyright.mp3": "6f0b357e10d2662cdc15b82887281ac999ec3902873e184d96bd71a856aa1fac",
+      "assets/originals/spotlight-sound-effect.mp3": "3bd1b52a7aea2446497d9b53f1b3282513d6b223446a1d75a4a966f134cea51c",
+      "assets/originals/tv-turn-on-effect.mp3": "53dc7def972f1cb0e1422954027b1307fcc06d7b9f6a31270090c89878365f6f",
+      "assets/originals/typewriter-sound-effect-hd.mp3": "5ce191bfaed85fdecd43a0fef944a4623f43a0c51f5efcd0b34442c7dab9422f",
+      "assets/originals/typing-on-keyboard-sound-effect.mp3": "6ba44c870282c3e2a7d79ab7afd13f458437bc2c568e6871389e829053870982",
+      "assets/originals/underwater-sound-effect-in-high-quality.mp3": "3b1513dcecc312feda0a6d425ac88839f989b875d60509d75198115e3272f9e1",
+      "assets/originals/vacuum-cleaner-sound-effect.mp3": "f01e0c43e0222d71f0f7bb2f2538201afd67170237cb947b41a277a248255de4",
+      "assets/originals/vanish-sound-effect.mp3": "faf56edfd7c552f952aa56c7bac734bd4716700446e36113bf2a9faec115bdda",
+      "assets/originals/vhs-pause-sound-in-out.mp3": "82587d7746ea753b559cb60bb9964aa7e1fb4ed790d28ae364ea6d746817a10a",
+      "assets/originals/vine-boom-sound-effect-longer-verison-for-real.mp3": "21498c496889a763e8f418aebaab28322b62311d30bfe54e2fe092d619272fa1",
+      "assets/originals/whoop-sound-effect.mp3": "c14ad7d286c3cb4f426f1f4b83e25f42fca36d0a63d4ad30eb83f258d3c64682",
+      "assets/originals/whoosh-sound-effect-hd-no-copyright.mp3": "e20a1bd015986c3729e5f42e9ce285ae317804b4625c7f3bf231dfd44d1c513a",
+      "assets/originals/wilhelm-scream-sound.mp3": "a0c35a117ae699c3d858b96f154f13ee61329302e8b0b1cbdce73674af628196",
+      "assets/originals/wrong-buzzer-sound-effect.mp3": "f8ce251b1b18200f358cd06c3b95823c5913f6ae6747275ce68589d1c6ffe9df",
+      "catalog.json": "775890f39314e74d20a2fc2ccd6edf58be3abc97c61dd599cbaf07f78e7c1330",
+      "LICENSE": "7f39fa91d9d270f07c3f31c9f969b72c38cdd889c9e169112d5594ba88c6b487",
+      "references/CATALOG.md": "ed7535fdb319e03e0bc1ab0ceb880760632d91f866d44d9d65daad9c8e456c49",
+      "references/editing.md": "dfe3b889777894b0513dc70439df91952711a501a9869ec37102bc73bbbab25e",
+      "references/USE_CASES.md": "18abbd3b782eba3a06402765df48f0fbfd4a49a7f4d3dcd5b71358ffca188536",
+      "scripts/sfx.py": "cad9d3de2eebbbd7898bb2cc71365e81c8dce8f7e40eeda681f3419937a4fb18",
+      "SKILL.md": "c549443af88777307c78ca26f1596c7fd3929231b1104ebd22bcb13f35cb58e3"
+    }
+  },
+  "meme-maker": {
+    "repo": "xevrion/claude-skill-meme-making",
+    "rev": "e66ffedb523a1b710fc1ea974b762d137b42a732",
+    "folder": "skills/meme-maker",
+    "files": {
+      "assets/fonts/Anton-OFL.txt": "eee1d24ff8f553eb732237c7dd9b945a78313ed49ad6de02872a47277741b44a",
+      "assets/fonts/Anton-Regular.ttf": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "assets/fonts/Arimo-OFL.txt": "11cce536cd2f3864d767003af5dcd739e2e15818cf2279b6175edeadd3960992",
+      "assets/fonts/Arimo.ttf": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca",
+      "assets/fonts/TitilliumWeb-Black.ttf": "6e064771c29aee4c79c9aebbd560db79faa71f4c1944ea27f12d82be8a04b1cb",
+      "assets/fonts/TitilliumWeb-OFL.txt": "72a06c86e19bea241f4d6cdafe616518830f8625a5c25b5a9b125d03cf309313",
+      "assets/fonts/TitilliumWeb-SemiBold.ttf": "7c92f15302d7ac1836015cb9cf4068796406667b304a061b75df8e11f1648c81",
+      "references/formats.md": "03c2cc07f5c9619ad67b3583e63eac8dc2b49d5ce0c039c51a391b1da2d1ebcd",
+      "scripts/meme.py": "878c601378111660f22a80ba42a6a112061742ad3cee6fd859d9d675d234ab78",
+      "SKILL.md": "d0c1a1aa335dbbd1f76fcaa5d1491e00ecf2fea9c9d1fd5c36beb4d89720c80a"
+    }
+  },
+  "graphify": {
+    "repo": "Graphify-Labs/graphify",
+    "rev": "6f8b2d1da28a9b53b7282ea2bfdaa90f1032f770",
+    "folder": "skills/graphify",
+    "files": {
+      "references/add-watch.md": "1e77351815547334c7e030f018dba513b303d397bf73d11fac47df03ace3b3f4",
+      "references/exports.md": "13ecd58be3826dc0172222579cf66ae64c5c1b780c468d40f4f7ca3e2b0f35b4",
+      "references/extraction-spec.md": "c21c9fbffec8a65f3fc8ad93c34ec698633846c3ba3a0e3543c71b1a32a6cad5",
+      "references/github-and-merge.md": "e5ebd90c7686f50363ff7a535556bc2f596d4c47ec1e6c8b95e11e36a0dfea2b",
+      "references/hooks.md": "c3141e7124be8d1f0e96ff3895220a1b6318a644c4c6a60120e4aa6b1cd92d4a",
+      "references/query.md": "314e98daa21478e697643ec5b7cef5a35d04c4eb410037b37e22ac457610a147",
+      "references/transcribe.md": "676a1e39aa6d43cdfcc416ec56616e36f7bad74066a82bd33a9485515b9a865c",
+      "references/update.md": "66a13120e96344c0c5c39c54d899b94244c1f50dad6b093af3d633f0a44a3654",
+      "SKILL.md": "1f6ebb5c412624a19b7447bed0c9d2ee4f29a104be307cb90819c8ffcc2bf902"
+    }
+  },
+  "ponytail": {
+    "repo": "DietrichGebert/ponytail",
+    "rev": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "folder": "skills/ponytail",
+    "files": {
+      "SKILL.md": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
+    }
+  }
+}

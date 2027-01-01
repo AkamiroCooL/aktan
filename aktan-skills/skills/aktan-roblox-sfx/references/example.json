@@ -1,0 +1,56 @@
+[
+  {
+    "time": 0.055,
+    "file": "huh-cat-meme.mp3",
+    "length": 0.31,
+    "peak_db": -7,
+    "duck_db": 8,
+    "event": "Вопрос котёнка",
+    "source": "https://www.myinstants.com/en/instant/huh-cat-meme-88154/"
+  },
+  {
+    "time": 1.25,
+    "file": "vine-boom.mp3",
+    "length": 0.85,
+    "peak_db": -6,
+    "duck_db": 5,
+    "event": "Появление героя",
+    "source": "https://www.myinstants.com/en/instant/vine-boom-sound-70972/"
+  },
+  {
+    "time": 2.61,
+    "file": "metal-pipe-clang.mp3",
+    "length": 0.5,
+    "peak_db": -15,
+    "duck_db": 3,
+    "event": "Провал первой платформы",
+    "source": "https://www.myinstants.com/en/instant/metal-pipe-clang-80894/"
+  },
+  {
+    "time": 6.84,
+    "file": "ding-sound-effect_2.mp3",
+    "length": 0.86,
+    "peak_db": -10,
+    "duck_db": 5,
+    "event": "Котёнок в руках",
+    "source": "https://www.myinstants.com/en/instant/ding-sound-effect/"
+  },
+  {
+    "time": 9.88,
+    "file": "faaah.mp3",
+    "length": 0.81,
+    "peak_db": -8,
+    "duck_db": 6,
+    "event": "Второй толчок над лавой",
+    "source": "https://www.myinstants.com/en/instant/faaah-63455/"
+  },
+  {
+    "time": 12.24,
+    "file": "anime-wow-sound-effect.mp3",
+    "length": 1.32,
+    "peak_db": -9,
+    "duck_db": 6,
+    "event": "Награда и сердце",
+    "source": "https://www.myinstants.com/en/instant/anime-wow/"
+  }
+]

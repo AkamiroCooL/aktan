@@ -1,6 +1,8 @@
-# AKTAN Director 3.0
+# AKTAN Director 4.0
 
-34 AKTAN skills. Director selects a small set per request. Includes the 2.0 workflows. [Superpowers](https://github.com/obra/superpowers) is optional and separate. See the [tested revision and 15 skill names](superpowers.lock.json). No Loore account required.
+[Eight new skills, five optional tools and setup](DIRECTOR4.md)
+
+43 packaged skills. Director selects a small set per request. Includes the 2.0 workflows. [Superpowers](https://github.com/obra/superpowers) is optional and separate. See the [tested revision and 15 skill names](superpowers.lock.json). No Loore account required.
 
 > $aktan-director Compare saves in Reels.csv over equal windows. Draft two chef shorts with distinct openings and verify the numbers. No upload.
 
@@ -51,7 +53,7 @@ python "$HOME/.codex/skills/.system/skill-installer/scripts/install-skill-from-g
 
 [Русский](README.ru.md) · [Before and after](examples.md) · [Contribute a test](CONTRIBUTING.md)
 
-A set of 34 Codex skills for creators who need a shot list, a tighter opening or a publishing check. Start with one brief. [AKTAN Director](skills/aktan-director/SKILL.md) selects the relevant instructions for that task.
+A set of 43 Codex skills for creators who need a shot list, a tighter opening or a publishing check. Start with one brief. [AKTAN Director](skills/aktan-director/SKILL.md) selects the relevant instructions for that task.
 
 > $aktan-director Turn “Today we’re making pasta” into an eight-second opening. I have a fork close-up, a plate with pooled sauce and a shot of the chef adding pasta water. Give me the edit in English. No upload.
 
@@ -66,7 +68,7 @@ A set of 34 Codex skills for creators who need a shot list, a tighter opening or
 Use Python 3.9+ and Git. The installer uses only the standard library. On platforms where Python is called `python3`, substitute that command below.
 
 ```sh
-git clone --single-branch --branch codex/aktan-director-3.0 https://github.com/AkamiroCooL/aktan.git
+git clone --single-branch --branch codex/aktan-director-4-memes https://github.com/AkamiroCooL/aktan.git
 cd aktan/aktan-skills
 python install.py --dry-run
 python install.py

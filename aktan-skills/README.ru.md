@@ -1,6 +1,8 @@
-# AKTAN Director 3.0
+# AKTAN Director 4.0
 
-34 навыка AKTAN. Director подбирает инструкции по задаче. Включает навыки версии 2.0. [Superpowers](https://github.com/obra/superpowers) подключается отдельно и не требует Loore. [Версия и 15 имён](superpowers.lock.json).
+[Новые навыки, пять инструментов и установка](DIRECTOR4.md)
+
+43 навыка AKTAN. Director подбирает инструкции по задаче. Включает навыки версии 2.0. [Superpowers](https://github.com/obra/superpowers) подключается отдельно и не требует Loore. [Версия и 15 имён](superpowers.lock.json).
 
 > $aktan-director Сравни сохранения в Reels.csv за одинаковый срок. Предложи две идеи для шефа, дай первые кадры и проверь расчёты. Без публикации.
 
@@ -65,7 +67,7 @@ python install.py --check
 
 [Демо установки](media/install.mp4) · [Монтаж первых восьми секунд](media/edit.mp4)
 
-34 навыка Codex для разработки и монтажа видео. Начни с [aktan-director](skills/aktan-director/SKILL.md). Он выбирает нужные инструкции по задаче и материалам.
+43 навыка Codex для разработки и монтажа видео. Начни с [aktan-director](skills/aktan-director/SKILL.md). Он выбирает нужные инструкции по задаче и материалам.
 
 > $aktan-director Подготовь из одной съёмки шефа англоязычный Short на 20 секунд и Reels про закулисье. Дай два разных начала и список общих кадров.
 
