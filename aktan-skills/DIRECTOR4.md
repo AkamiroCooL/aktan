@@ -2,6 +2,10 @@
 
 В комплекте 37 навыков с префиксом aktan- и шесть навыков для еды и YouTube. Grill Me и пять сторонних инструментов устанавливаются отдельно. Для локального режима не нужны ключи API или подписки.
 
+## Adobe After Effects
+
+[Локальный MCP для Windows](after-effects/README.md) подключается отдельно. Director передаёт работу с композициями в aktan-motion-design. При обновлении сохраните обе предыдущие папки aktan-director и aktan-motion-design вне skills.
+
 ## Grill Me
 
 [Grill Me от Matt Pocock](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/grill-me) подключается вместе с grilling. Для установки только этой пары после обновления Director выполните из aktan-skills команду `py -3.12 tools_v4.py --grill-only`. Полная установка tools_v4.py уже включает оба навыка. При обновлении предыдущей версии сохраните старую папку aktan-director вне skills, затем выполните install.py и install.py --check.

@@ -1,6 +1,6 @@
 # AKTAN Director 4.0
 
-[Новые навыки, Grill Me, пять инструментов и установка](DIRECTOR4.md)
+[Новые навыки, Grill Me, пять инструментов и установка](DIRECTOR4.md) · [After Effects MCP](after-effects/README.md)
 
 43 навыка AKTAN. Director подбирает инструкции по задаче. Включает навыки версии 2.0. [Superpowers](https://github.com/obra/superpowers) подключается отдельно и не требует Loore. [Версия и 15 имён](superpowers.lock.json).
 
@@ -8,7 +8,7 @@
 
 [Шаблон CSV](skills/aktan-analytics/template.csv) · Один аккаунт и формат на файл. Запуск из этой папки — `python skills/aktan-analytics/scripts/reels.py Reels.csv`. Статус продвижения пиши одинаково. Память хранится локально в ~/.codex/aktan-memory по запросу.
 
-Для обновления старой версии сначала сохрани папку aktan-director за пределами skills и сравни изменения. Установщик не заменяет изменённые файлы. Старое видео установки показывает 14 навыков.
+Для обновления старой версии сначала сохрани папки aktan-director и aktan-motion-design за пределами skills и сравни изменения. Установщик не заменяет изменённые файлы. Старое видео установки показывает 14 навыков.
 
 ## Cinematic Studio
 
