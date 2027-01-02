@@ -22,7 +22,7 @@ class DirectorTests(unittest.TestCase):
 
     def test_pins(self):
         lock = json.loads((ROOT/"tools-v4.lock.json").read_text(encoding="utf8"))
-        self.assertEqual(set(lock), set(tools_v4.NOTES))
+        self.assertEqual(set(lock), set(tools_v4.NOTES).union(tools_v4.GRILL))
         for tool in lock.values():
             self.assertRegex(tool["rev"], "^[0-9a-f]{40}$")
             self.assertIn("SKILL.md", tool["files"])
@@ -57,3 +57,32 @@ class DirectorTests(unittest.TestCase):
             results = list(mod["search"]("TEST", Path(d)))
             self.assertTrue(results[0]["verified_file"])
             self.assertIsNone(results[1]["verified_file"])
+
+    def test_grill_integration(self):
+        from unittest.mock import patch
+
+        director = (SKILLS/"aktan-director/SKILL.md").read_text(encoding="utf8")
+        self.assertIn("открой навык grilling", director)
+        lock = json.loads((ROOT/"tools-v4.lock.json").read_text(encoding="utf8"))
+        self.assertEqual(lock["grilling"]["rev"], lock["grill-me"]["rev"])
+        with TemporaryDirectory() as d:
+            root = Path(d)
+            cache, dest = root/"cache", root/"skills"
+            for name in tools_v4.GRILL:
+                entry = lock[name]
+                for file in entry["files"]:
+                    source = cache/"skills"/entry["folder"]/file
+                    source.parent.mkdir(parents=True, exist_ok=True)
+                    data = ("---\nname: " + name + "\n---\n").encode()
+                    source.write_bytes(data)
+                    entry["files"][file] = hashlib.sha256(data).hexdigest()
+            (root/"tools-v4.lock.json").write_text(json.dumps(lock))
+            with patch.object(tools_v4, "ROOT", root):
+                tools_v4.install(dest, cache, grill_only=True)
+                tools_v4.install(dest, cache, grill_only=True)
+                self.assertEqual({p.name for p in dest.iterdir()}, {"grilling", "grill-me"})
+                custom = dest/"grilling/SKILL.md"
+                custom.write_text("custom")
+                with self.assertRaisesRegex(ValueError, "Existing skill differs"):
+                    tools_v4.install(dest, cache, grill_only=True)
+                self.assertEqual(custom.read_text(), "custom")

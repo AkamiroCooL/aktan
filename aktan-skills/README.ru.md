@@ -1,6 +1,6 @@
 # AKTAN Director 4.0
 
-[Новые навыки, пять инструментов и установка](DIRECTOR4.md)
+[Новые навыки, Grill Me, пять инструментов и установка](DIRECTOR4.md)
 
 43 навыка AKTAN. Director подбирает инструкции по задаче. Включает навыки версии 2.0. [Superpowers](https://github.com/obra/superpowers) подключается отдельно и не требует Loore. [Версия и 15 имён](superpowers.lock.json).
 

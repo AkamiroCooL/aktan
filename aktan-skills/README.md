@@ -1,6 +1,6 @@
 # AKTAN Director 4.0
 
-[Eight new skills, five optional tools and setup](DIRECTOR4.md)
+[Eight new skills, Grill Me, five optional tools and setup](DIRECTOR4.md)
 
 43 packaged skills. Director selects a small set per request. Includes the 2.0 workflows. [Superpowers](https://github.com/obra/superpowers) is optional and separate. See the [tested revision and 15 skill names](superpowers.lock.json). No Loore account required.
 
@@ -68,7 +68,7 @@ A set of 43 Codex skills for creators who need a shot list, a tighter opening or
 Use Python 3.9+ and Git. The installer uses only the standard library. On platforms where Python is called `python3`, substitute that command below.
 
 ```sh
-git clone --single-branch --branch codex/aktan-director-4-memes https://github.com/AkamiroCooL/aktan.git
+git clone --single-branch --branch codex/aktan-director-4-grill-me https://github.com/AkamiroCooL/aktan.git
 cd aktan/aktan-skills
 python install.py --dry-run
 python install.py

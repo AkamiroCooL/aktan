@@ -1,4 +1,4 @@
-"""Install the five optional Director tools from pinned files, never overwriting skills."""
+"""Install optional Director tools from pinned files, never overwriting skills."""
 import argparse
 import concurrent.futures
 import hashlib
@@ -11,6 +11,7 @@ import urllib.parse
 import urllib.request
 
 ROOT = Path(__file__).resolve().parent
+GRILL = ("grilling", "grill-me")
 NOTES = {
     "fun-sfx": "This AKTAN profile contains 28 selected effects, with 71 searchable entries. For file availability run aktan-meme-sounds/scripts/catalog.py. Do not assume every path exists. Upstream verify expects the full collection. Audio permissions are unverified.",
     "meme-sounds": "Offline AKTAN profile. Never bulk fetch. Use only cleared non-musical audio and local effects. The four originals in sounds/ are available offline.",
@@ -46,7 +47,7 @@ def prepare(name, entry, folder, cache):
             with urllib.request.urlopen(url, timeout=60) as result:
                 data = result.read()
         data = checked(data, out, sha)
-        if rel == "SKILL.md":
+        if rel == "SKILL.md" and name in NOTES:
             head, sep, rest = data.decode("utf8").partition("\n---\n")
             if not sep:
                 raise ValueError(name)
@@ -66,10 +67,12 @@ def identical(existing, staged):
     return existing.read_bytes() == staged.read_bytes()
 
 
-def install(home, cache=None):
+def install(home, cache=None, grill_only=False):
     lock = json.loads((ROOT / "tools-v4.lock.json").read_text(encoding="utf8"))
-    if set(lock) != set(NOTES):
+    if set(lock) != set(NOTES).union(GRILL):
         raise ValueError("Check dependency list")
+    if grill_only:
+        lock = {name: lock[name] for name in GRILL}
     home = home.expanduser().resolve()
     home.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=home.parent) as td:
@@ -92,5 +95,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--dest", type=Path, default=Path(os.getenv("CODEX_HOME", Path.home()/".codex"))/"skills")
     p.add_argument("--cache", type=Path, help="Optional checked-out AKTAN4 dependency cache")
+    p.add_argument("--grill-only", action="store_true", help="Install only Grill Me and grilling")
     args = p.parse_args()
-    install(args.dest, args.cache)
+    install(args.dest, args.cache, args.grill_only)

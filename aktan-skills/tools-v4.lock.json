@@ -100,5 +100,23 @@
     "files": {
       "SKILL.md": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
     }
+  },
+  "grilling": {
+    "repo": "mattpocock/skills",
+    "rev": "558baad362af1352fb24c7998d758ba15ed8d581",
+    "folder": "skills/productivity/grilling",
+    "files": {
+      "SKILL.md": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
+      "agents/openai.yaml": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+    }
+  },
+  "grill-me": {
+    "repo": "mattpocock/skills",
+    "rev": "558baad362af1352fb24c7998d758ba15ed8d581",
+    "folder": "skills/productivity/grill-me",
+    "files": {
+      "SKILL.md": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637",
+      "agents/openai.yaml": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b"
+    }
   }
 }
