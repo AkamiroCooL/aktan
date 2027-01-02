@@ -4,7 +4,7 @@
 
 ## Adobe After Effects
 
-[Локальный MCP для Windows](after-effects/README.md) подключается отдельно. Director передаёт работу с композициями в aktan-motion-design. При обновлении сохраните обе предыдущие папки aktan-director и aktan-motion-design вне skills.
+[Локальный MCP для Windows](after-effects/README.md) подключается отдельно. Director передаёт импорт, монтаж, эффекты, сохранение AEP и проверку рендера MP4 в aktan-motion-design. При обновлении сохраните обе предыдущие папки aktan-director и aktan-motion-design вне skills.
 
 ## Grill Me
 

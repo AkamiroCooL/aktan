@@ -26,8 +26,8 @@ def check(live=False):
     result={r["id"]:r["result"] for r in responses}
     assert result[0]["serverInfo"]["name"]=="after_effects"
     tools=result[2]["tools"]
-    assert {t["name"] for t in tools}=={"project_info","composition_info","create_composition","add_text","fade_in"}
-    assert {t["name"] for t in tools if t["annotations"]["readOnlyHint"]}=={"project_info","composition_info"}
+    assert {t["name"] for t in tools}=={"project_info","composition_info","create_composition","add_text","fade_in","import_video","place_clip","impact_fx","save_project","assemble_edit","render_mp4","render_status"}
+    assert {t["name"] for t in tools if t["annotations"]["readOnlyHint"]}=={"project_info","composition_info","render_status"}
     for i,key in [(3,"layer"),(4,"width")]:
         assert result[i]["isError"] and result[i]["content"][0]["text"]=="Invalid "+key
     if live:

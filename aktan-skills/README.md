@@ -68,7 +68,7 @@ A set of 43 Codex skills for creators who need a shot list, a tighter opening or
 Use Python 3.9+ and Git. The installer uses only the standard library. On platforms where Python is called `python3`, substitute that command below.
 
 ```sh
-git clone --single-branch --branch codex/aktan-director-4-after-effects https://github.com/AkamiroCooL/aktan.git
+git clone --single-branch --branch codex/aktan-ae-montage https://github.com/AkamiroCooL/aktan.git
 cd aktan/aktan-skills
 python install.py --dry-run
 python install.py
